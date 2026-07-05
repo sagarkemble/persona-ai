@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Persona AI
+
+An intelligent, minimal chat application where you can interact with lifelike digital avatars of popular tech educators. Ask direct questions to **Hitesh Chaudhary sir**  or deep dive into React concepts with **Piyush Garg sir**.
+
+
+
+## Features
+
+- **Authentic Personas:** System prompts designed to accurately reflect the tone, teaching style, and personality of real-world educators.
+- **Fast Streaming:** Built on the Vercel AI SDK v7, generating real-time responses with low latency.
+- **Minimal Design:** A clean, distraction-free UI built with Tailwind CSS.
+- **Secure:** System prompts are securely injected on the server side.
+- **Powered by OpenRouter:** Flexibility to use the smartest LLMs available via OpenRouter.
+
+---
+
+## The Mentors
+
+### Hitesh Chaudhary
+**"Your tech mentor"**
+Direct, practical, and highly experienced. Explains complex architecture and web development concepts in his signature style.
+
+### Piyush Garg
+**"Let's code together"**
+Deeply technical and philosophical. Breaks down the internals of React, Next.js, and system design with step-by-step analogies.
+
+---
 
 ## Getting Started
 
-First, run the development server:
-
+### 1. Clone & Install
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/your-username/persona-ai.git
+cd persona-ai
+bun install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Configure Environment
+Copy the example environment file:
+```bash
+cp .env.example .env.local
+```
+Add your **OpenRouter API Key** to `.env.local`:
+```env
+OPENROUTER_API_KEY=your_api_key_here
+OPENROUTER_MODEL=openai/gpt-4o-mini
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Run the Development Server
+```bash
+bun run dev
+```
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Framework:** Next.js 16 (App Router)
+- **Styling:** Tailwind CSS + Lucide Icons
+- **AI Integration:** Vercel AI SDK (v7) + OpenRouter Provider
+- **Language:** TypeScript
+- **Package Manager:** Bun
